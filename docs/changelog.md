@@ -10,6 +10,7 @@
 - Prepared the implementation of the log file export feature (#2).
 
 API: 5.63
+
 Based on novelibre 5.66.9
 
 
@@ -18,6 +19,7 @@ Based on novelibre 5.66.9
 - Resizing the progress window is now limited.
 
 API: 5.63
+
 Based on novelibre 5.65.1
 
 
@@ -26,6 +28,7 @@ Based on novelibre 5.65.1
 - Update for better "dark mode" support.
 
 API: 5.63
+
 Based on novelibre 5.64.4
 
 
@@ -35,6 +38,7 @@ Based on novelibre 5.64.4
 - Refactored the code
 
 API: 5.63
+
 Based on novelibre 5.63.2
 
 
@@ -44,6 +48,7 @@ Based on novelibre 5.63.2
 - Changed the icon colors.
 
 API: 5.50
+
 Based on novelibre 5.50.0
 
 
@@ -52,6 +57,7 @@ Based on novelibre 5.50.0
 Making sure the project's word count logging is activated.
 
 API: 5.44
+
 Based on novelibre 5.49.1
 
 
@@ -60,6 +66,7 @@ Based on novelibre 5.49.1
 - Using the menu methods provided with novelibre 5.44.
 
 API: 5.44
+
 Based on novelibre 5.44.3
 
 
@@ -68,6 +75,7 @@ Based on novelibre 5.44.3
 - Refactored the code, processing the word count log with integers.
 
 API: 5.41
+
 Based on novelibre 5.41.0
 
 ### Version 5.2.0
@@ -75,6 +83,7 @@ Based on novelibre 5.41.0
 Added/changed icons.
 
 API: 5.0
+
 Based on novelibre 5.29.7 (5.30.0)
 
 ### Version 5.1.1
@@ -83,6 +92,7 @@ Based on novelibre 5.29.7 (5.30.0)
   Reintegrated the controller mixin class into the view class.
 
 API: 5.0
+
 Based on novelibre 5.26.4
 
 ### Version 5.0.6
@@ -90,6 +100,7 @@ Based on novelibre 5.26.4
 - Refactored the code for better performance.
 
 API: 5.0
+
 Based on novelibre 5.19.1
 
 ### Version 5.0.5
@@ -98,6 +109,7 @@ Library update:
 - Refactor the code for better maintainability.
 
 API: 5.0
+
 Based on novelibre 5.0.28
 
 ### Version 4.3.0
